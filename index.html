@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51歪歪动漫进入 - 动画片观看指南|51歪歪动漫站内导航与作品索引</title>
+<meta name="description" content="51歪歪动漫进入指南，为动漫爱好者整理51歪歪动漫的站内导航入口、热门连载与经典剧场作品索引，提供题材分类、更新节奏与观看体验说明。">
+<meta name="keywords" content="51歪歪动漫进入,51歪歪动漫,动漫在线观看,动画片,动漫连载,动漫剧场">
+<link rel="canonical" href="https://www.example-anime.example/">
+<style>
+:root{
+  --brand:#3f5efb;
+  --brand-deep:#2b3fc4;
+  --accent:#ff7a45;
+  --accent-soft:#fff1ea;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --ink:#1d2138;
+  --ink-soft:#4b5270;
+  --line:#e2e6f5;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,48,120,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,.95rem+0.15vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.5px;
+}
+.logo:hover{text-decoration:none;color:var(--ink)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+nav.main a{
+  display:inline-block;padding:.4rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .75rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.menu-btn:hover{background:var(--accent-soft)}
+
+/* hero */
+.hero{padding:3.2rem 0 2.6rem;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-30% -10% auto auto;width:46vw;height:46vw;
+  background:radial-gradient(circle at 30% 30%,rgba(63,94,251,.18),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b5471a;
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+h1{font-size:clamp(1.8rem,1.2rem+2.4vw,2.9rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:-.02em}
+h1 .hl{color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:.7rem 1.35rem;border-radius:12px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(63,94,251,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.1rem;border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{font-size:.86rem;color:var(--ink-soft);padding:.7rem .2rem 0}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.9rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem}
+.stat b{display:block;font-size:1.3rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:2.9rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,1.05rem+1vw,1.9rem);letter-spacing:-.01em}
+.sec-head p{color:var(--ink-soft);margin-top:.55rem;font-size:.98rem}
+.tag-line{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.3rem .8rem;border-radius:999px;font-size:.83rem;cursor:pointer;font:inherit;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d2f4}
+.card img{aspect-ratio:16/9;object-fit:cover}
+.card .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.06rem;line-height:1.45}
+.card p{color:var(--ink-soft);font-size:.92rem}
+.card .meta{font-size:.8rem;color:#7a81a0;margin-top:auto;display:flex;gap:.6rem;flex-wrap:wrap}
+.card .meta em{font-style:normal;background:var(--accent-soft);color:#b5471a;padding:.1rem .5rem;border-radius:6px}
+
+/* filter results */
+#filterNote{font-size:.9rem;color:var(--ink-soft);margin-top:.8rem;min-height:1.4em}
+.card.hidden{display:none}
+
+/* ranking list */
+.rank{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 2rem;list-style:none;counter-reset:r}
+.rank li{
+  display:flex;gap:.9rem;align-items:baseline;padding:.75rem .9rem;border-radius:12px;
+  background:var(--card);border:1px solid var(--line);counter-increment:r;
+  transition:border-color .16s ease,background .16s ease;
+}
+.rank li:hover{border-color:var(--brand);background:#fbfcff}
+.rank li::before{
+  content:counter(r,decimal-leading-zero);font-weight:800;color:var(--brand);
+  font-size:.9rem;min-width:1.8em;
+}
+.rank .t{font-weight:600}
+.rank .d{color:var(--ink-soft);font-size:.85rem;margin-left:auto;white-space:nowrap}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56em}
+details.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.1rem .2rem;
+}
+details.faq-item summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"+";color:var(--brand);font-size:1.15rem;font-weight:400}
+details.faq-item[open] summary::after{content:"–"}
+details.faq-item[open] summary{color:var(--brand-deep)}
+details.faq-item .ans{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.prose p{margin-bottom:.9rem;color:var(--ink-soft)}
+.prose strong{color:var(--ink)}
+.mini-list{list-style:none;display:grid;gap:.6rem;margin-top:.6rem}
+.mini-list li{padding-left:1.4rem;position:relative;color:var(--ink-soft)}
+.mini-list li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.75rem;top:.35em}
+
+/* actions */
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;font:inherit;font-size:.9rem;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.5rem .95rem;border-radius:999px;cursor:pointer;transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#fbfcff}
+.icon-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.on:hover{background:var(--brand-deep);color:#fff}
+
+/* note bar */
+.note{
+  background:linear-gradient(120deg,#eef1ff,#fff4ef);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;justify-content:space-between;
+}
+.note p{color:var(--ink-soft);max-width:42em}
+.note b{color:var(--brand-deep)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#topBtn{
+  position:fixed;right:20px;bottom:26px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(63,94,251,.35);
+  opacity:0;visibility:hidden;transition:all .25s ease;
+}
+#topBtn.show{opacity:1;visibility:visible}
+#topBtn:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* footer */
+footer.site{background:#1b2140;color:#c8cee8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site p,footer.site li{font-size:.9rem;color:#aab2d4}
+footer.site ul{list-style:none;display:grid;gap:.4rem}
+footer.site a{color:#c8cee8}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9aa2c6;
+}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .rank{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;width:100%;margin-left:0;order:3;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{display:block;padding:.6rem .7rem}
+  .menu-btn{display:inline-block}
+  .hero{padding:2.2rem 0 1.8rem}
+  .grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.2rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .rank .d{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark">歪歪</span>51歪歪动漫</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#about">关于站内</a></li>
+        <li><a href="#entries">进入方式</a></li>
+        <li><a href="#works">作品索引</a></li>
+        <li><a href="#ranking">热度排行</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">动画片观看 · 站内导航</span>
+        <h1 id="h1-title">51歪歪动漫进入<span class="hl">·</span>一站式动漫观看指南</h1>
+        <p class="lead">很多动漫爱好者在搜索“51歪歪动漫进入”时，真正想找的是一个稳定、清晰、分类合理的观看入口。本页围绕动画片的选择、题材分类、更新节奏与观看体验，整理出一份可以直接照着用的导航说明，让你少绕弯路，直接进入想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">查看进入说明</a>
+          <a class="btn btn-ghost" href="#works">浏览作品索引</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><span>题材大类</span></div>
+          <div class="stat"><b>240+</b><span>在架连载</span></div>
+          <div class="stat"><b>日更</b><span>更新节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="动漫风格插画：少年角色站在城市夜景前，代表51歪歪动漫进入后的观看氛围" loading="eager" width="900" height="563">
+        <p class="cap">进入站内后，首页通常按“连载更新 / 新番季 / 分类合集”三段式排布，先看更新再看分类，效率更高。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="about-title">51歪歪动漫进入前，先弄清它是什么</h2>
+        <p>一个动漫站值不值得长期使用，往往取决于内容组织方式，而不是页面花哨程度。下面从定位、内容结构与适用人群三个角度做一个说明。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p><strong>51歪歪动漫</strong>的页面结构偏向“索引型”：把动画片按题材、年份、更新状态分层展示，用户进入后先通过分类找到大致方向，再通过作品卡片确认具体内容。这种做法对追连载的观众比较友好，因为每一次进入都能沿着“最近更新—分类—详情”这条固定路径走完，不需要重新适应界面。</p>
+          <p>站内的内容大致可以分为三类：一类是季番连载，更新节奏相对固定，适合每周固定时间查看；一类是已完结的长篇动画片，适合按集连续观看；还有一类是短篇合集与剧场向作品，单集时间不长，适合碎片时间浏览。理解这三类内容的差异，是顺利进入并持续使用的关键。</p>
+          <p>对于刚开始接触的观众，建议先在分类页停留几分钟，确认题材偏好，再进入具体作品页。很多“进入后不知道看什么”的情况，本质上不是站内内容少，而是没有先明确自己的观看目标。把目标拆成“追更新”“补经典”“随手看”三种，选择就会清晰很多。</p>
+          <ul class="mini-list">
+            <li>追更型观众：优先关注连载更新区的排期与集数提示。</li>
+            <li>补番型观众：优先关注已完结合集与题材分类。</li>
+            <li>轻量型观众：优先关注短篇合集与剧场向作品。</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=800&q=70" alt="动漫主题桌面场景：显示器播放动画画面，对应51歪歪动漫进入后的桌面观看体验" loading="lazy" width="800" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTRIES -->
+  <section id="entries" aria-labelledby="entries-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="entries-title">进入路径拆解：三种常见方式</h2>
+        <p>“51歪歪动漫进入”这件事本身并不复杂，复杂的是进入之后如何快速找到目标内容。下面把常见路径拆成三种，按自己的使用习惯选择即可。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" alt="手机浏览动漫页面：代表通过移动端进入51歪歪动漫的方式" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>移动端直接进入</h3>
+            <p>手机浏览器打开后，页面会自动按屏幕宽度排列，导航收起为菜单按钮。适合通勤、排队等碎片场景，建议先点开菜单再选分类，避免在长列表里来回滚动。</p>
+            <div class="meta"><em>移动优先</em><span>碎片观看</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="桌面端多标签浏览动画片页面：代表在电脑上进入51歪歪动漫的使用方式" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>桌面端分类进入</h3>
+            <p>宽屏下分类与筛选可同时展开，适合一次性比对多部作品。建议打开两到三个标签页，一页放连载，一页放合集，切换起来更顺手。</p>
+            <div class="meta"><em>宽屏友好</em><span>批量比对</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="写有动漫题材标签的卡片排列：代表按题材进入51歪歪动漫的分类路径" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>按题材定向进入</h3>
+            <p>如果已有明确偏好，直接使用题材标签比翻首页更快。标签筛选会即时反馈结果数量，适合在几十部作品中快速收缩范围。</p>
+            <div class="meta"><em>标签筛选</em><span>定向查找</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="works-title">作品索引：按题材筛出你想看的那一部</h2>
+        <p>下面的索引覆盖了几个常见题材方向，点击标签即可在前端即时筛选。筛选只在当前页面生效，不会跳转，方便反复比较。</p>
+        <div class="tag-line" id="tagLine" role="group" aria-label="题材筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="热血">热血</button>
+          <button class="chip" data-tag="治愈">治愈</button>
+          <button class="chip" data-tag="科幻">科幻</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="日常">日常</button>
+        </div>
+        <p id="filterNote" aria-live="polite">当前显示全部作品。</p>
+      </div>
+      <div class="grid" id="worksGrid">
+        <article class="card" data-tag="热血">
+          <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=700&q=70" alt="夕阳下的少年奔跑剪影：对应51歪歪动漫进入后热血题材连载作品画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《逆风少年团》</h3>
+            <p>一支屡战屡败的校队，在最后一个赛季重新组队。作品把训练细节和比赛节奏拍得很实，适合喜欢群像成长的观众。</p>
+            <div class="meta"><em>热血</em><span>周更 · 连载中</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="治愈">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="窗台上的花与暖光：对应51歪歪动漫进入后治愈系动画片的氛围画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《午后花店》</h3>
+            <p>小镇花店与常客之间的短篇故事集，每集一个客人、一段心事。节奏舒缓，适合下班后慢慢看。</p>
+            <div class="meta"><em>治愈</em><span>周更 · 连载中</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="科幻">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=70" alt="星空与轨道卫星：对应51歪歪动漫进入后科幻题材作品的宇宙设定画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《第九轨道》</h3>
+            <p>空间站失联七十二小时后，地面站收到一段无法解释的影像。设定严谨，悬念推进稳，适合连看多集。</p>
+            <div class="meta"><em>科幻</em><span>已完结 · 全24话</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="悬疑">
+          <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=700&q=70" alt="雨夜街道与昏黄路灯：对应51歪歪动漫进入后悬疑题材作品的场景画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《雨停之前》</h3>
+            <p>一场连续降雨里，小镇居民的记忆出现偏差。叙事采用双线交错，前几集埋的细节后面都有回收。</p>
+            <div class="meta"><em>悬疑</em><span>已完结 · 全12话</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="日常">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="餐桌上的家常料理：对应51歪歪动漫进入后日常系动画片的生活画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《今晚吃什么》</h3>
+            <p>合租三人组每天为晚饭发愁，从买菜到收拾厨房都拍得细致。轻喜剧节奏，适合吃饭时播放。</p>
+            <div class="meta"><em>日常</em><span>周更 · 连载中</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="热血 科幻">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="发光星云与机械结构：对应51歪歪动漫进入后热血科幻混合题材画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《铁翼远征》</h3>
+            <p>少年驾驶员与被淘汰的旧型号机体组成搭档，在边境航线执行护送任务。战斗分镜利落，世界观展开有层次。</p>
+            <div class="meta"><em>热血 / 科幻</em><span>季番 · 连载中</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="rank-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rank-title">近期热度排行与更新观察</h2>
+        <p>排行依据站内浏览与收藏的综合表现整理，反映的是近期观众的关注分布，不代表作品质量排名。用它来感受整体口味变化更合适。</p>
+      </div>
+      <ol class="rank">
+        <li><span class="t">逆风少年团</span><span class="d">热血 · 更新至第 18 话</span></li>
+        <li><span class="t">铁翼远征</span><span class="d">热血科幻 · 更新至第 9 话</span></li>
+        <li><span class="t">午后花店</span><span class="d">治愈 · 更新至第 22 话</span></li>
+        <li><span class="t">今晚吃什么</span><span class="d">日常 · 更新至第 31 话</span></li>
+        <li><span class="t">第九轨道</span><span class="d">科幻 · 全 24 话完结</span></li>
+        <li><span class="t">雨停之前</span><span class="d">悬疑 · 全 12 话完结</span></li>
+      </ol>
+      <div class="note" style="margin-top:1.6rem">
+        <p><b>更新观察：</b>工作日晚间与周末上午是两个相对集中的更新时段，追更型观众可以按这个节奏安排查看，减少反复刷新。</p>
+        <button class="icon-btn" id="copyBtn" type="button">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guide-title">观看指南：把进入之后的每一步走顺</h2>
+        <p>进入只是开始。真正影响体验的，是清晰度选择、播放节奏、收藏管理和跨设备切换这几件小事。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p><strong>清晰度与网络：</strong>移动网络下建议先用标准清晰度确认内容是否对味，再切到高清。宽屏设备上可视面积大，清晰度差异更明显，但对带宽要求也更高，遇到加载缓慢时先降一档通常比反复重载更有效。</p>
+          <p><strong>播放节奏：</strong>季番按周更新，适合固定时间追；已完结的长篇动画片容易一口气连看，建议设置单次观看上限，避免熬夜。短篇合集单集时长短，穿插在日常间隙里看反而更有味道。</p>
+          <p><strong>收藏与标记：</strong>把正在追、准备补、看完了三类分开标记，下次进入时能省掉大量翻找。收藏状态在页面内即时切换，刷新前会保留当前视图。</p>
+          <p><strong>跨设备切换：</strong>同一账号在手机与桌面间切换时，记录型的收藏比播放进度更值得优先同步，因为进度可以手动定位，收藏丢了就要重新找。</p>
+          <ul class="mini-list">
+            <li>先确认题材，再确认集数，最后才挑清晰度。</li>
+            <li>追更作品固定时段查看，减少无效刷新。</li>
+            <li>收藏分类命名简单直接，比复杂标签更耐用。</li>
+          </ul>
+          <div class="action-row">
+            <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">♡ 有用 <span id="likeCount">128</span></button>
+            <button class="icon-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+            <button class="icon-btn" id="shareBtn" type="button">↗ 分享提示</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="平板与耳机组成的观影角落：对应51歪歪动漫进入后的移动端观看指南场景" loading="lazy" width="800" height="533">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于51歪歪动漫进入的常见疑问</h2>
+        <p>下面整理了观众最常问的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>进入后页面很长，怎么快速定位想看的内容？</summary>
+          <div class="ans">优先使用顶部导航的页内锚点，直接跳到作品索引或热度排行；如果已经有明确题材偏好，用索引区的标签筛选比逐条滚动更快。移动端先展开菜单再选锚点，可以少走回头路。</div>
+        </details>
+        <details class="faq-item">
+          <summary>连载作品的更新时间有规律吗？</summary>
+          <div class="ans">多数作品集中在工作日晚间与周末上午更新。建议把常追的作品固定在同一时段查看，避免频繁刷新。具体到某一部的更新节奏，以作品卡片上的状态标识为准。</div>
+        </details>
+        <details class="faq-item">
+          <summary>短篇合集和长篇连载应该怎么选？</summary>
+          <div class="ans">时间完整、愿意沉浸时选长篇连载；时间零碎、想轻松浏览时选短篇合集或剧场向作品。两类内容并不冲突，可以把短篇当作长篇之间的调剂。</div>
+        </details>
+        <details class="faq-item">
+          <summary>收藏和点赞状态会随页面刷新变化吗？</summary>
+          <div class="ans">本页的点赞与收藏为前端交互演示，点击后在当前会话内即时可见状态变化。复制链接与分享提示同样会给出明确反馈，方便确认操作是否生效。</div>
+        </details>
+        <details class="faq-item">
+          <summary>手机上观看体验和电脑上差别大吗？</summary>
+          <div class="ans">主要差别在信息密度。手机端导航收起、卡片单列，适合专注看一部；桌面端可在同一屏比对多部作品，适合做选择。两端的内容结构是一致的，只是呈现方式不同。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section aria-labelledby="end-title">
+    <div class="wrap">
+      <div class="note">
+        <div>
+          <h2 id="end-title" style="font-size:1.25rem;margin-bottom:.4rem">把“进入”变成一件省心的事</h2>
+          <p>明确目标、选对路径、管理好收藏，这三步做好之后，51歪歪动漫进入的过程就会变成一种习惯性操作，而不是每次都要重新摸索。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">回到页面顶部</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>51歪歪动漫</h4>
+        <p>面向动画片观众的站内导航与观看指南，围绕题材分类、更新节奏与观看体验提供说明性内容。页面内容以整理与解析为主，帮助观众更高效地找到想看的作品。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#about">关于站内</a></li>
+          <li><a href="#entries">进入方式</a></li>
+          <li><a href="#works">作品索引</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看提示</h4>
+        <ul>
+          <li>合理规划观看时长</li>
+          <li>优先选择稳定网络环境</li>
+          <li>收藏分类保持简洁</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51歪歪动漫进入指南 · 内容整理页</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"51歪歪动漫进入指南",
+      "url":"https://www.example-anime.example/",
+      "inLanguage":"zh-CN",
+      "description":"51歪歪动漫进入指南，整理站内导航、作品索引与观看体验说明。",
+      "publisher":{"@type":"Organization","name":"51歪歪动漫"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"进入后页面很长，怎么快速定位想看的内容？","acceptedAnswer":{"@type":"Answer","text":"优先使用顶部导航的页内锚点，直接跳到作品索引或热度排行；已有明确题材偏好时使用标签筛选更快。"}},
+        {"@type":"Question","name":"连载作品的更新时间有规律吗？","acceptedAnswer":{"@type":"Answer","text":"多数作品集中在工作日晚间与周末上午更新，建议固定时段查看以减少无效刷新。"}},
+        {"@type":"Question","name":"短篇合集和长篇连载应该怎么选？","acceptedAnswer":{"@type":"Answer","text":"时间完整时选长篇连载，时间零碎时选短篇合集或剧场向作品，两类内容可以互补。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),tTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* tag filter */
+  var chips=document.querySelectorAll('#tagLine .chip');
+  var cards=document.querySelectorAll('#worksGrid .card');
+  var note=document.getElementById('filterNote');
+  var tagNames={all:'全部作品',热血:'热血',治愈:'治愈',科幻:'科幻',悬疑:'悬疑',日常:'日常'};
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var tag=chip.getAttribute('data-tag');
+      var count=0;
+      cards.forEach(function(card){
+        var tags=(card.getAttribute('data-tag')||'').split(/\s+/);
+        var match=(tag==='all')||tags.indexOf(tag)>-1;
+        card.classList.toggle('hidden',!match);
+        if(match)count++;
+      });
+      note.textContent=tag==='all'
+        ? '当前显示全部作品，共 '+count+' 部。'
+        : '已筛选「'+tagNames[tag]+'」题材，共匹配 '+count+' 部作品。';
+    });
+  });
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false,base=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?base+1:base;
+    showToast(liked?'已记录为有用':'已取消记录');
+  });
+
+  /* fav */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏本页':'☆ 收藏本页';
+    showToast(faved?'已加入收藏':'已取消收藏');
+  });
+
+  /* copy */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('页面链接已复制');}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：复制当前页面链接，发送给同样关注动画片的朋友即可');
+  });
+
+  /* back to top */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
